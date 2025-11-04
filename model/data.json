@@ -1,0 +1,28 @@
+{
+  "employees": [
+    {
+      "id": 1,
+      "name": "Rajesh",
+      "role": "Frontend Developer",
+      "salary": "55,000",
+      "email": "rajesh@example.com",
+      "department": "IT"
+    },
+    {
+      "id": 2,
+      "name": "Mani",
+      "role": "Tester",
+      "salary": "45,000",
+      "email": "mani@example.com",
+      "department": "QA"
+    },
+    {
+      "id": 3,
+      "name": "Yindra",
+      "role": "Backend Developer",
+      "salary": "60,000",
+      "email": "yindra@example.com",
+      "department": "Engineering"
+    }
+  ]
+}
